@@ -37,7 +37,7 @@
 ## Установка
 
 ```bash
-# нужна только Python 3 и pyyaml
+# нужен только Python 3 и pyyaml
 sudo apt install python3-yaml   # Ubuntu/Debian
 ```
 
